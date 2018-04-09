@@ -21,7 +21,7 @@ These are `configs` the `Connection` instance will use. They can be set in `/con
 **Properties**
 
 | Name | Type | Description |
-| --- | --- | --- |
+| --- | :---: | --- |
 | Config | <code>object</code> | The non-`pool`-specific configs |
 | Config.user | <code>string</code> | Your **MySQL** `username` |
 | Config.database | <code>string</code> | The name of the `database` |
@@ -30,7 +30,7 @@ These are `configs` the `Connection` instance will use. They can be set in `/con
 | Config.debug | <code>boolean</code> | If `true`, will print detailed `logs` to the console |
 | Config.keepAlive | <code>number</code> | The interval at which a `ping` will be sent to the `database` |
 | Pool | <code>object</code> | The `pool`-specific configs |
-| Pool.[poolname | <code>number</code> | A specific `pool`, denoted by the `[poolname]` you specify |
+| Pool.[poolname] | <code>number</code> | A specific `pool`, denoted by the `[poolname]` you specify |
 | Pool.[poolname].host | <code>number</code> | The `host-address`  for the sepcified `pool` |
 | Pool.[poolname].password | <code>number</code> | The `password` for the sepcified `pool` |
 

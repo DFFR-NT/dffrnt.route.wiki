@@ -30,9 +30,9 @@ These are `configs` the `Connection` instance will use. They can be set in `/con
 | Config.debug | <code>boolean</code> | If `true`, will print detailed `logs` to the console |
 | Config.keepAlive | <code>number</code> | The interval at which a `ping` will be sent to the `database` |
 | Pool | <code>object</code> | The `pool`-specific configs |
-| Pool.[poolname] | <code>number</code> | A specific `pool`, denoted by the `[poolname]` you specify |
-| Pool.[poolname].host | <code>number</code> | The `host-address`  for the sepcified `pool` |
-| Pool.[poolname].password | <code>number</code> | The `password` for the sepcified `pool` |
+| Pool.[name] | <code>number</code> | A specific `pool`, denoted by the `[name]` you specify |
+| Pool.[name].host | <code>number</code> | The `host-address`  for the sepcified `pool` |
+| Pool.[name].password | <code>number</code> | The `password` for the sepcified `pool` |
 
 <a name="Connection"></a>
 
